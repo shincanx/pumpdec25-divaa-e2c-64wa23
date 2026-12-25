@@ -52,7 +52,10 @@
 // and re-sorting by reserve would quietly substitute a different strategy.
 // A held mint that disappears from the account with no order pending is
 // forgotten immediately, so completed or written-off positions never block
-// a slot or linger in the exit loop.
+// a slot or linger in the exit loop. The entered-ever set is not forgotten
+// with it: one ignition attempt per mint is the whole discipline, and a
+// mint that already had its chance does not get a second ticket just
+// because the first position closed quickly.
 
 import { runBot } from './vendor/makefun-bot.ts';
 import type { Batch, BotState, OrderInput } from './vendor/makefun-bot.ts';
