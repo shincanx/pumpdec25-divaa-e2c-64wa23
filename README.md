@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/shincanx/pumpdec25-divaa-e2c-64wa23/rank.svg)](https://make.fun/c/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899)
 [![reward](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/shincanx/pumpdec25-divaa-e2c-64wa23/reward.svg)](https://make.fun/c/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899)
 
-Entry for the make.fun bounty: https://make.fun/c/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899
+Entry for the make.fun bounty: https://make.fun/c/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899 — [bounty page](https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899).
 
 A pump.fun paper-trading bot. It enters a mint only when its CreateEvent has
 been seen, it trades in the current batch, and its real quote reserve is in
